@@ -18,6 +18,7 @@ inverters:
     v_mpp_nom: 1080
     v_dc_max: 1500
     n_mppt: 12
+    n_inputs: 24
     i_max_mppt: 40
     eff_max_pct: 99.02
     eff_euro_pct: 98.8
