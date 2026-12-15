@@ -19,6 +19,7 @@ v_mpp_nom: 1080.0
 v_dc_max: 1500.0
 i_max_dc: 390.0
 n_mppt: 6
+n_inputs: 28
 eff_max_pct: 99.0
 eff_euro_pct: 98.8
 dimensions:

@@ -72,7 +72,7 @@
       Point_11=0,0
     End of TCubicProfile
   End of TConverter
-  NbInputs=6
+  NbInputs=28
   NbMPPT=6
   TanPhiMin=-0.000
   TanPhiMax=0.000
